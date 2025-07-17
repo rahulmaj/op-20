@@ -1,0 +1,35 @@
+{
+    "name": "@btc-vision/moto",
+    "version": "1.0.0",
+    "description": "Moto",
+    "main": "index.js",
+    "scripts": {
+        "build": "asc src/index.ts --target release --measure --uncheckedBehavior never"
+    },
+    "author": "BlobMaster41",
+    "license": "LICENSE.MD",
+    "devDependencies": {
+        "@types/node": "^24.0.3",
+        "assemblyscript": "^0.28.2",
+        "prettier": "^3.6.0"
+    },
+    "keywords": [
+        "bitcoin",
+        "smart",
+        "contract",
+        "runtime",
+        "opnet",
+        "OP_NET",
+        "wrapped bitcoin",
+        "wbtc"
+    ],
+    "homepage": "https://opnet.org",
+    "type": "module",
+    "dependencies": {
+        "@assemblyscript/loader": "^0.28.2",
+        "@btc-vision/btc-runtime": "^1.8.1",
+        "@btc-vision/opnet-transform": "^0.1.6",
+        "gulplog": "^2.2.0",
+        "ts-node": "^10.9.2"
+    }
+}
